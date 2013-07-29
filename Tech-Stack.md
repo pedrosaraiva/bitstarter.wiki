@@ -23,3 +23,6 @@
 1. Async.js - https://github.com/caolan/async
 1. requirejs
 1. gruntjs
+
+### Testing
+1. jasmine - http://pivotal.github.io/jasmine/
