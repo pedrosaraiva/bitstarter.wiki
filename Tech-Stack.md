@@ -19,4 +19,5 @@
 1. SASS OR LESS
 1. Cluster - http://learnboost.github.io/cluster/
 1. Connect
+1. Twitter Bootstrap 3
 1. Async.js - https://github.com/caolan/async
