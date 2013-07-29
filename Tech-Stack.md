@@ -27,3 +27,4 @@
 
 ### Testing
 1. jasmine - http://pivotal.github.io/jasmine/
+1. mocha
