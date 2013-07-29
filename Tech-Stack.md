@@ -4,6 +4,7 @@
 1. JQUERY
 1. Mustache or jekyll
 1. Modernizr
+1. Moment.js
 
 ###  BackEnd
 1. NodeJS/Express/request
