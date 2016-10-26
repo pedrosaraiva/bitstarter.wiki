@@ -18,7 +18,7 @@
 1. MongoDB
 
 ### Testing
-1. jasmine - http://pivotal.github.io/jasmine/
+1. jasmine - http://jasmine.github.io/
 1. mocha
 
 ### Utils
